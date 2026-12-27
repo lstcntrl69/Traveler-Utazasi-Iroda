@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Traveller - Kapcsolat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+   <header>
+        <h1>✈ Traveller</h1>
+        <p>Utazási iroda - Fedezd fel velünk a világot!</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Főoldal</a></li>
+            <li><a href="uticelok.html">Úti célok</a></li>
+            <li><a href="ajanlatok.html">Ajánlatok</a></li>
+            <li><a href="foglalas.html">Foglalás</a></li>
+            <li><a href="rolunk.html">Rólunk</a></li>
+            <li><a href="kapcsolat.html" class="aktiv">Kapcsolat</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h2>Kapcsolat</h2>
+
+        <h3>Elérhetőségeink</h3>
+        <ul>
+            <li>Cím: 1051 Budapest, Példa utca 12.</li>
+            <li>Telefon: +36 1 234 5678</li>
+            <li>E-mail: info@traveller.hu</li>
+            <li>Nyitvatartás: hétfő - péntek, 9:00 - 17:00</li>
+        </ul>
+
+        <h3>Írj nekünk!</h3>
+        <form class="urlap">
+            <label for="knev">Név:</label>
+            <input type="text" id="knev">
+
+            <label for="email">E-mail cím:</label>
+            <input type="text" id="email">
+
+            <label for="uzenet">Üzenet:</label>
+            <textarea id="uzenet" rows="5"></textarea>
+
+            <button type="button" onclick="uzenetKuldes()">Küldés</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>Traveller Utazási Iroda | 3300 Eger, Rákóczi út 48. | info@traveller.hu</p>
+        <p>Készítették: Kiss Márk , Császár Eduárd </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
