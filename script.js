@@ -1,21 +1,5 @@
 // ===== Traveller utazási iroda - közös JavaScript =====
 
-// 1. FŐOLDAL: napszaknak megfelelő köszönés
-// Csak akkor fut le, ha az oldalon van "udvozles" azonosítójú elem (vagyis a főoldalon).
-let udvozles = document.getElementById("udvozles");
-
-if (udvozles != null) {
-    let ora = new Date().getHours();
-
-    if (ora < 10) {
-        udvozles.innerHTML = "Jó reggelt! Üdvözlünk a Traveller oldalán!";
-    } else if (ora < 18) {
-        udvozles.innerHTML = "Jó napot! Üdvözlünk a Traveller oldalán!";
-    } else {
-        udvozles.innerHTML = "Jó estét! Üdvözlünk a Traveller oldalán!";
-    }
-}
-
 // 2. AJÁNLATOK: a kedvezmények doboz megjelenítése és elrejtése
 function kedvezmenyMutat() {
     let doboz = document.getElementById("kedvezmenyek");
