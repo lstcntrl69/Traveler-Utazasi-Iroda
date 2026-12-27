@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Traveller - Ajánlatok</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+   <header>
+        <h1>✈ Traveller</h1>
+        <p>Utazási iroda - Fedezd fel velünk a világot!</p>
+    </header>
+
+   <nav>
+        <ul>
+            <li><a href="index.html">Főoldal</a></li>
+            <li><a href="uticelok.html">Úti célok</a></li>
+            <li><a href="ajanlatok.html" class="aktiv">Ajánlatok</a></li>
+            <li><a href="foglalas.html">Foglalás</a></li>
+            <li><a href="rolunk.html">Rólunk</a></li>
+            <li><a href="kapcsolat.html">Kapcsolat</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h2>Aktuális ajánlataink</h2>
+        <p>Az árak egy főre vonatkoznak, és tartalmazzák a repülőjegyet és a szállást.</p>
+
+        <table>
+            <tr>
+                <th>Úti cél</th>
+                <th>Időtartam</th>
+                <th>Ellátás</th>
+                <th>Ár / fő</th>
+            </tr>
+            <tr><td>Párizs</td><td>4 nap</td><td>Reggeli</td><td>120 000 Ft</td></tr>
+            <tr><td>Róma</td><td>4 nap</td><td>Reggeli</td><td>110 000 Ft</td></tr>
+            <tr><td>Santorini</td><td>7 nap</td><td>Félpanzió</td><td>250 000 Ft</td></tr>
+            <tr><td>Bali</td><td>10 nap</td><td>Félpanzió</td><td>450 000 Ft</td></tr>
+            <tr><td>Tokió</td><td>8 nap</td><td>Reggeli</td><td>520 000 Ft</td></tr>
+            <tr><td>New York</td><td>6 nap</td><td>Reggeli</td><td>480 000 Ft</td></tr>
+        </table>
+
+        <h2>Kedvezmények</h2>
+        <button onclick="kedvezmenyMutat()">Kedvezmények mutatása / elrejtése</button>
+
+        <div id="kedvezmenyek" class="doboz" style="display: none;">
+            <ul>
+                <li>Diákoknak 10% kedvezmény</li>
+                <li>4 fő felett 5% csoportos kedvezmény</li>
+                <li>Előfoglalás esetén (3 hónappal előre) 15% kedvezmény</li>
+            </ul>
+        </div>
+
+        <p class="kozepre"><a class="gomb" href="foglalas.html">Tovább a foglaláshoz</a></p>
+    </main>
+
+    <footer>
+        <p>Traveller Utazási Iroda | 3300 Eger, Rákóczi út 48. | info@traveller.hu</p>
+        <p>Készítették: Kiss Márk , Császár Eduárd </p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
