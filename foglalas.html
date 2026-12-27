@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Traveller - Foglalás</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>✈ Traveller</h1>
+        <p>Utazási iroda - Fedezd fel velünk a világot!</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Főoldal</a></li>
+            <li><a href="uticelok.html">Úti célok</a></li>
+            <li><a href="ajanlatok.html">Ajánlatok</a></li>
+            <li><a href="foglalas.html" class="aktiv">Foglalás</a></li>
+            <li><a href="rolunk.html">Rólunk</a></li>
+            <li><a href="kapcsolat.html">Kapcsolat</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h2>Foglalás</h2>
+        <p>Töltsd ki az űrlapot, és számold ki, mennyibe kerül az utazás!</p>
+
+        <form class="urlap">
+            <label for="nev">Név:</label>
+            <input type="text" id="nev" placeholder="Teljes neved">
+
+            <label for="uticel">Úti cél:</label>
+            <select id="uticel">
+                <option value="120000">Párizs - 120 000 Ft / fő</option>
+                <option value="110000">Róma - 110 000 Ft / fő</option>
+                <option value="250000">Santorini - 250 000 Ft / fő</option>
+                <option value="450000">Bali - 450 000 Ft / fő</option>
+                <option value="520000">Tokió - 520 000 Ft / fő</option>
+                <option value="480000">New York - 480 000 Ft / fő</option>
+            </select>
+
+            <label for="letszam">Utazók száma:</label>
+            <input type="number" id="letszam" value="1" min="1" max="10">
+
+            <label>
+                <input type="checkbox" id="diak"> Diák vagyok (10% kedvezmény)
+            </label>
+
+            <button type="button" onclick="arSzamitas()">Ár kiszámítása</button>
+        </form>
+
+        <p id="eredmeny" class="doboz"></p>
+    </main>
+
+    <footer>
+        <p>Traveller Utazási Iroda | 3300 Eger, Rákóczi út 48. | info@traveller.hu</p>
+        <p>Készítették: Kiss Márk , Császár Eduárd </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
